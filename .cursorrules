@@ -1,0 +1,22 @@
+You are building the production website for "Nykia B Luxury Hair", a premium handmade human hair wig brand.
+
+BRAND NAME — STRICT RULE:
+The ONLY brand name allowed anywhere in this codebase (UI text, page titles, meta tags, alt text, comments, mock data, footer copyright) is "Nykia B Luxury Hair". The /design-reference folder contains Stitch-generated mockups that incorrectly use the placeholder names "E&B Hair Lab" and "L'Elixir" / "L'Elixir Atelier". These names must NEVER appear in any file you generate. Always substitute them with "Nykia B Luxury Hair" (or "Nykia B" for short-form contexts like a compact logo lockup).
+
+DESIGN SYSTEM SOURCE OF TRUTH:
+Use /design-reference/aura_of_elegance/DESIGN.md as the canonical design system (colors, typography, spacing, radii, shadows, components). Use the code.html files in /design-reference/ as structural/visual references for layout, spacing, and component composition only — never copy their brand text or placeholder copy verbatim.
+
+TECH STACK:
+- Next.js 14 App Router, TypeScript strict mode
+- Tailwind CSS, configured with the exact design tokens from DESIGN.md (colors, fontFamily, spacing, borderRadius)
+- Fonts: EB Garamond (headings, via next/font/google) and Manrope (body, via next/font/google)
+- State: React Context + localStorage for the shopping bag (no backend/payment yet — see PROMPT 7)
+- Icons: lucide-react
+- No CSS-in-JS, no styled-components — Tailwind utility classes only, matching the existing token names (bg-surface, text-on-surface, etc.)
+
+CODE CONVENTIONS:
+- Components in /components, organized by domain (/components/layout, /components/product, /components/ui, /components/admin)
+- Reusable primitives in /components/ui (Button, Card, Badge, Input) before building page-specific sections
+- All images via next/image with explicit width/height or fill
+- Mobile-first responsive design (the brand's primary traffic is mobile/social)
+- Accessibility: semantic HTML, alt text on all images, visible focus states

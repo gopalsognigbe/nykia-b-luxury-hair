@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Amina Unit - L'ELIXIR ATELIER</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#000000",
+                    "inverse-primary": "#c8c6c5",
+                    "on-primary-container": "#858383",
+                    "on-primary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "on-surface": "#1d1b19",
+                    "on-surface-variant": "#444748",
+                    "on-secondary-fixed-variant": "#504536",
+                    "soft-gold": "#F2E6C3",
+                    "surface-dim": "#ded9d4",
+                    "surface-variant": "#e6e2dd",
+                    "on-tertiary": "#ffffff",
+                    "on-background": "#1d1b19",
+                    "outline": "#747878",
+                    "inverse-on-surface": "#f5f0eb",
+                    "surface": "#fef8f3",
+                    "on-tertiary-container": "#4f3e00",
+                    "surface-container": "#f2ede8",
+                    "tertiary": "#735c00",
+                    "deep-gold": "#B38F2D",
+                    "on-secondary-container": "#6c6150",
+                    "surface-tint": "#5f5e5e",
+                    "secondary-fixed-dim": "#d4c4b0",
+                    "on-tertiary-fixed": "#241a00",
+                    "surface-container-highest": "#e6e2dd",
+                    "tertiary-fixed-dim": "#e9c349",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed": "#221a0d",
+                    "secondary-container": "#eeddc8",
+                    "tertiary-container": "#cca730",
+                    "on-primary-fixed-variant": "#474746",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "on-tertiary-fixed-variant": "#574500",
+                    "outline-variant": "#c4c7c7",
+                    "tertiary-fixed": "#ffe088",
+                    "on-error-container": "#93000a",
+                    "surface-container-high": "#ece7e2",
+                    "pure-white": "#FFFFFF",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed": "#1c1b1b",
+                    "on-secondary": "#ffffff",
+                    "inverse-surface": "#32302d",
+                    "surface-bright": "#fef8f3",
+                    "secondary-fixed": "#f0e0cb",
+                    "error-container": "#ffdad6",
+                    "background": "#fef8f3",
+                    "secondary": "#685d4c",
+                    "surface-container-low": "#f8f3ee",
+                    "primary-fixed": "#e5e2e1",
+                    "primary-container": "#1c1b1b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "stack-sm": "12px",
+                    "stack-lg": "48px",
+                    "gutter": "24px",
+                    "unit": "8px",
+                    "margin-mobile": "20px",
+                    "margin-desktop": "64px",
+                    "container-max": "1280px",
+                    "stack-md": "24px"
+            },
+            "fontFamily": {
+                    "headline-sm": [
+                            "EB Garamond"
+                    ],
+                    "headline-lg": [
+                            "EB Garamond"
+                    ],
+                    "body-md": [
+                            "Manrope"
+                    ],
+                    "headline-md": [
+                            "EB Garamond"
+                    ],
+                    "display-lg": [
+                            "EB Garamond"
+                    ],
+                    "caption": [
+                            "Manrope"
+                    ],
+                    "body-lg": [
+                            "Manrope"
+                    ],
+                    "label-md": [
+                            "Manrope"
+                    ],
+                    "headline-lg-mobile": [
+                            "EB Garamond"
+                    ]
+            },
+            "fontSize": {
+                    "headline-sm": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg": [
+                            "40px",
+                            {
+                                    "lineHeight": "48px",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-md": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "display-lg": [
+                            "64px",
+                            {
+                                    "lineHeight": "72px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "caption": [
+                            "12px",
+                            {
+                                    "lineHeight": "16px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-md": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "fontWeight": "500"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom scrollbar for horizontal lists */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col font-body-md">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-surface dark:bg-surface-container shadow-sm dark:shadow-none flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 z-50 transition-all duration-300">
+<button class="text-on-surface-variant hover:opacity-70 transition-opacity duration-300 scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<div class="font-headline-md text-headline-md tracking-widest text-primary dark:text-inverse-primary text-center flex-1">
+            L'ELIXIR
+        </div>
+<button class="text-on-surface-variant hover:opacity-70 transition-opacity duration-300 scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pb-stack-lg pt-stack-md">
+<!-- Product Hero Section (Gallery + Details) -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter mb-stack-lg">
+<!-- Image Gallery (Left/Top) -->
+<div class="col-span-1 lg:col-span-7 flex flex-col gap-unit">
+<!-- Main Image -->
+<div class="w-full aspect-[4/5] bg-surface-container rounded-lg overflow-hidden relative shadow-[0_20px_40px_-15px_rgba(0,0,0,0.05)]">
+<img alt="The Amina Unit - Natural Black HD Lace Wig" class="w-full h-full object-cover object-center" data-alt="A highly detailed, editorial-style close-up portrait of a luxurious natural black HD lace wig worn by a model. The hair is long, straight, and flawlessly silky, cascading down her shoulders. The setting is a minimalist, high-end studio with a soft beige background matching the brand's nude aesthetic. Soft, diffuse lighting highlights the flawless integration of the lace at the hairline, exuding an aura of elegance and premium craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIJHCB9xqo8uiEPgxOOopzvV89bRrhdcjN1DoXZXaNJ_z3ai2NCkLIublCBiPWOlIInuHwUOwnPe2brn6TnBP1AaA7D0k-rAnImAEdNDzOrmZWioONKQkmlp2wVmCKz2yF423fwETHRZWaaSUvmXpLqECUlc3kirr0CUL7BhCAG7zZ9fY_x3oPlp80poej2hinLwQ0wMXeeClvWsBXTNuKLfSeZKkrvN4RJvEfRH-53nWi3yGU4yWyB0sSE_AZxIn8MWTOu1x_MNc"/>
+</div>
+<!-- Thumbnails -->
+<div class="flex gap-unit overflow-x-auto hide-scrollbar pb-2">
+<button class="flex-none w-24 aspect-[4/5] bg-surface-container rounded-lg overflow-hidden border-2 border-deep-gold">
+<img alt="Thumbnail 1" class="w-full h-full object-cover object-center" data-alt="Editorial close-up of a premium natural black wig in a minimalist studio setting with soft nude background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBf3qae6rCJ6-29pyqmI2ruRD2r_oTdWBNx7DVl2Qi01OrxhjteaxG3FcEL7yJIJdHQ5su5ya7Eok6_5SAZnIl5KNebwQ18YdbwpOHQGgYb4wuzPZGOB13HKo7CAZVH6fYLckkR1LMBRZdB9DEz2ZTHczbo5KaPjgjofuTHB1EG5WFrXpRRuYETr-BSrEM60SfAmvbdNlSnm-Dp0jG73a5nLeZ2-_epYgRhnSQkkm8aYUdOWXaH3P_MXCjxoY3YJHC-0NCT-uqKHyY"/>
+</button>
+<button class="flex-none w-24 aspect-[4/5] bg-surface-container rounded-lg overflow-hidden border-2 border-transparent hover:border-soft-gold transition-colors">
+<img alt="Hairline Detail" class="w-full h-full object-cover object-center" data-alt="Extreme macro shot focusing on the intricate, flawless HD lace hairline of a natural black wig. Soft lighting emphasizes the individual hand-tied hair strands against a fair skin tone in a premium studio environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCfY43lJk2eQz9ErB0i7VYa_as0T0oFBDmhYG9ZaY1FX-7JNlOvCts7IpHL_9cjCjMufpucDPFr6eKi_NzfAwTOSAzusK_IJli4D9tsljIqvzU2sXrADvOW3WLMcg-lAGt4k8nMyukuRJFBJccJYIPr7NtQmrsXIhuh2hEJMstNVqNoQ6S-uT4-o-rmvF11-x6iyfLQ_NuWQCth-YwmVmceZ7QavlaBa5Is-x0013bU1Jfm-pV5wbxT1LnfRTfcG06sgPreRuNQKs"/>
+</button>
+<button class="flex-none w-24 aspect-[4/5] bg-surface-container rounded-lg overflow-hidden border-2 border-transparent hover:border-soft-gold transition-colors">
+<img alt="Texture Detail" class="w-full h-full object-cover object-center" data-alt="Close-up detail shot showing the rich, silky texture of long, natural black human hair. The lighting creates a luxurious sheen on the strands, set against a soft, elegant nude beige background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZ8DqGGHTt1XdKGjcjMtMWZKdZnDv6E_mzQN7Xl7OdygeKxfvhpOLw8SdxsO9kTKSGeZ8u2-AgjXNpL7Hs0xz7fPrPw1zyK4lzxuARR-8wca5TenrdKRTVR5AdDyrpG54JMrCKpauugPW6YXpeEXwAKLMIvCnyN2QDLrrZ6wx5ylekaSk-Wjv_T8oNssSLsONOCT0E2GtO4ntZh23BVZJbTqJjBde2Ti4hogfKIjfysVlfGGTra3wQbKkf8hDciK9AFzvt_UCFxOI"/>
+</button>
+</div>
+</div>
+<!-- Product Details (Right/Bottom) -->
+<div class="col-span-1 lg:col-span-5 flex flex-col pt-stack-sm lg:pt-stack-md lg:pl-stack-sm">
+<!-- Badges -->
+<div class="flex gap-unit mb-stack-sm">
+<span class="inline-flex items-center px-4 py-1.5 rounded-full bg-inverse-on-surface text-on-surface font-label-md text-label-md uppercase tracking-wider">
+                        Handmade
+                    </span>
+<span class="inline-flex items-center px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md uppercase tracking-wider flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-deep-gold"></span> In Stock
+                    </span>
+</div>
+<!-- Title & Price -->
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-2">The Amina Unit</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-md">$450.00</p>
+<div class="w-full h-px bg-surface-variant mb-stack-md"></div>
+<!-- Description -->
+<p class="font-body-md text-body-md text-on-surface mb-stack-md leading-relaxed">
+                    A masterpiece of subtle elegance. The Amina Unit offers unparalleled naturalness with its ultra-fine HD invisible lace and meticulous hand-tied construction. Designed for the modern sophisticate seeking a flawless, undetectable hairline.
+                </p>
+<!-- Specifications Grid -->
+<div class="grid grid-cols-2 gap-y-stack-sm gap-x-gutter mb-stack-md">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-1">Length</p>
+<p class="font-body-md text-body-md text-primary">22" (Inches)</p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-1">Color</p>
+<p class="font-body-md text-body-md text-primary">Natural Black</p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-1">Lace Type</p>
+<p class="font-body-md text-body-md text-primary">HD Invisible</p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-1">Density</p>
+<p class="font-body-md text-body-md text-primary">180%</p>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-col gap-unit mt-auto pt-stack-sm">
+<button class="w-full bg-primary text-on-primary py-4 px-6 rounded-none font-label-md text-label-md uppercase tracking-widest hover:bg-deep-gold transition-colors duration-300 flex justify-center items-center gap-2">
+<span>Add to Bag</span>
+</button>
+<button class="w-full bg-transparent border border-primary text-primary py-4 px-6 rounded-none font-label-md text-label-md uppercase tracking-widest hover:bg-surface-container transition-colors duration-300 flex justify-center items-center gap-2">
+<!-- Custom WhatsApp Icon SVG since Material Symbols doesn't have brand icons -->
+<svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"></path></svg>
+<span>Consult via WhatsApp</span>
+</button>
+</div>
+</div>
+</section>
+<!-- The Lab's Process Section (Bento Grid Style) -->
+<section class="py-stack-lg border-t border-surface-variant">
+<div class="text-center mb-stack-md">
+<h2 class="font-headline-md text-headline-md text-primary mb-2">The Atelier Process</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Every unit is a testament to meticulous craftsmanship, born in our laboratory to ensure absolute perfection.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="bg-surface-container rounded-xl p-8 flex flex-col items-center text-center shadow-[0_20px_40px_-15px_rgba(0,0,0,0.03)] hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,0.08)] transition-shadow duration-300">
+<div class="w-16 h-16 rounded-full bg-soft-gold flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-tertiary" data-icon="content_cut" style="font-size: 32px;">content_cut</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Precision Cut</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Expertly sheared and shaped by our master stylists for a flawless drape that frames your features.</p>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container rounded-xl p-8 flex flex-col items-center text-center shadow-[0_20px_40px_-15px_rgba(0,0,0,0.03)] hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,0.08)] transition-shadow duration-300">
+<div class="w-16 h-16 rounded-full bg-soft-gold flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-tertiary" data-icon="fingerprint" style="font-size: 32px;">fingerprint</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Hand-Tied Canvas</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Individual strands meticulously knotted onto HD invisible lace, creating the illusion of natural growth.</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container rounded-xl p-8 flex flex-col items-center text-center shadow-[0_20px_40px_-15px_rgba(0,0,0,0.03)] hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,0.08)] transition-shadow duration-300">
+<div class="w-16 h-16 rounded-full bg-soft-gold flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-tertiary" data-icon="water_drop" style="font-size: 32px;">water_drop</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Elixir Treatment</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Bathed in our signature deep-conditioning serum to ensure lasting luster, softness, and vitality.</p>
+</div>
+</div>
+</section>
+<!-- Related Units Section -->
+<section class="py-stack-lg">
+<h2 class="font-headline-md text-headline-md text-primary mb-stack-sm">Complete the Look</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
+<!-- Related 1 -->
+<a class="group block" href="#">
+<div class="w-full aspect-[4/5] bg-surface-container rounded-lg overflow-hidden mb-4 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)]">
+<img alt="The Celine Unit" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" data-alt="A sophisticated portrait of a sleek, dark brown bob wig on a model. The setting is high-end minimal editorial, featuring a nude beige backdrop. The lighting is soft and flattering, highlighting the blunt cut and high shine of the premium human hair." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiEY1owcq90Uzs_EYeZuydaQQlVSBzOlKb-eLw_-OYmsydlVdIMwHJFcC_NdI646YpitBOdd0e1PVDn9ptF0LSTF3UhI3lom-K3cLtiIY0mYmjBOGg2H9Dl2bwctvEJbjy3dPjHnSmJH_sElzFMRGom3KsC5No2KrvNuL6a0ITxD5nv6BhVieHTYAeedH24Z16ifJetBZ25iB89b4MiJC_drO1Aw70D-TO__eQDE373DLeOnGspYl-kwtD3BUm2cldRaqRms3zb0U"/>
+</div>
+<h3 class="font-label-md text-label-md text-primary text-center">THE CELINE</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-center text-sm mt-1">$380.00</p>
+</a>
+<!-- Related 2 -->
+<a class="group block" href="#">
+<div class="w-full aspect-[4/5] bg-surface-container rounded-lg overflow-hidden mb-4 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)]">
+<img alt="The Maya Unit" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" data-alt="Editorial imagery of a voluminous, curly black wig. The model poses gracefully in a minimalist studio bathed in warm, diffused light. The nude background enhances the luxurious texture and movement of the hair, conveying a sense of premium elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYXobejYAgGJkbeMKV9qrDZv4cgKfv-Xz8RLuDeh_ebUh27QmHIRtowKGknKi5NfmQOkxFR_Hy7-jvoFTY8tIctF47daDM0gNlcxWnwIDDGMxrsp94yaujleXRq0HqmV6HYGoERXmfIERzVMQyZPg_ycLy26N-ShmrxC4gq4YtEWU30lS1IcLdy9BtxAbItgI94HomVrxtphy80zrDznE2nCp7_7T2XVPQzqcOi3u2ouyKo-wFT3JoKSwlOvRmYa36Xv89UFYZ51E"/>
+</div>
+<h3 class="font-label-md text-label-md text-primary text-center">THE MAYA</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-center text-sm mt-1">$420.00</p>
+</a>
+<!-- Related 3 -->
+<a class="group block" href="#">
+<div class="w-full aspect-[4/5] bg-surface-container rounded-lg overflow-hidden mb-4 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)]">
+<img alt="Silk Wrap Accessories" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" data-alt="A minimalist flat lay of luxurious, champagne-colored silk hair wraps and accessories resting on a textured nude surface. Soft, directional light creates gentle shadows, emphasizing the premium material and the brand's sophisticated aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdjqK9Ccb2WXec6eKr076CM41ZYt9HlVnsRTHJ2foXtkNvGoGHbndRrETiJLtoBNrpjPj6RQhf-km_GMECtRfEuKhJVi33v2__xXsiR1MTwAXSHSLKj0ZnkrZ2tHFKFimBjNxTr-DbeuT2yNhLrzRO4Bzkk7UMJsMqHo_8VDj19oYQKLjs0j6pE9Dvgmuo_jRvgZIRuzhwlIruKGsA7d6-DvtNVqNLuFH_LD29cDf-4Gq4HRgxZ9nmA6R8kCvQdTLp4vSfEjc_Auc"/>
+</div>
+<h3 class="font-label-md text-label-md text-primary text-center">SILK PRESERVATION KIT</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-center text-sm mt-1">$65.00</p>
+</a>
+<!-- Related 4 -->
+<a class="group block" href="#">
+<div class="w-full aspect-[4/5] bg-surface-container rounded-lg overflow-hidden mb-4 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)]">
+<img alt="Elixir Hair Serum" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" data-alt="A sleek, frosted glass bottle of hair serum with a gold dropper, placed elegantly on a beige stone pedestal. The lighting is clean and bright, casting subtle shadows that highlight the high-end, clinical yet beautiful nature of the product." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVm7CxbnKx4V7mODJNJRuBKvXwmEcPLTUGtVyOHagCoyGOpka7tvPfMI5jBVByH4qcMfbcNIBpmuLdZCIcoP2gIO1fbulS5LjoTEUnO1GNTFDCpVYO9uDOfoPwFR1gJXmD649pRE1HoytHoqCQ4QRJ-tk6s5I3nP1iv8UWDAhxlqGhejf0l32B6wO1Z2rEgf_e6BLGRSMxGsWYVIhnq77T9BvMUwoJcYy_vRux1d3RNK6_vO6VD8493o8gtXAMOX4gCfXzMk2QJ1s"/>
+</div>
+<h3 class="font-label-md text-label-md text-primary text-center">L'ELIXIR SERUM</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-center text-sm mt-1">$85.00</p>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-inverse-surface w-full bottom-0 flex flex-col items-center py-16 px-margin-mobile md:px-margin-desktop space-y-8">
+<div class="font-headline-sm text-headline-sm text-primary dark:text-on-primary-fixed text-center">
+            L'ELIXIR
+        </div>
+<nav class="flex flex-wrap justify-center gap-6 md:gap-8">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-deep-gold transition-colors duration-200" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-deep-gold transition-colors duration-200" href="#">Shipping &amp; Returns</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-deep-gold transition-colors duration-200" href="#">Wholesale</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-deep-gold transition-colors duration-200" href="#">Contact Us</a>
+</nav>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant text-center text-sm">
+            © 2024 L'ELIXIR HAIR LABORATORY. ALL RIGHTS RESERVED.
+        </p>
+</footer>
+</body></html>

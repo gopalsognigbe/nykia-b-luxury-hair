@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@config "../tailwind.config.ts";
+
+:root {
+  --font-headline: "EB Garamond";
+  --font-body: "Manrope";
+}
+
+body {
+  background-color: #fef8f3;
+  color: #1d1b19;
+  overflow-x: hidden;
+}

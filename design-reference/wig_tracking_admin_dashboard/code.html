@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>E&amp;B Hair Lab - Inventory Management</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#241a00",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-container": "#4f3e00",
+                    "pure-white": "#FFFFFF",
+                    "on-secondary-fixed-variant": "#504536",
+                    "tertiary": "#735c00",
+                    "inverse-primary": "#c8c6c5",
+                    "surface-container-high": "#ece7e2",
+                    "tertiary-fixed-dim": "#e9c349",
+                    "inverse-surface": "#32302d",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#858383",
+                    "deep-gold": "#B38F2D",
+                    "surface-container-highest": "#e6e2dd",
+                    "on-surface": "#1d1b19",
+                    "secondary": "#685d4c",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "on-surface-variant": "#444748",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#cca730",
+                    "error-container": "#ffdad6",
+                    "surface-container-low": "#f8f3ee",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed": "#ffe088",
+                    "secondary-container": "#eeddc8",
+                    "surface": "#fef8f3",
+                    "secondary-fixed": "#f0e0cb",
+                    "primary-fixed": "#e5e2e1",
+                    "on-primary-fixed-variant": "#474746",
+                    "on-secondary-fixed": "#221a0d",
+                    "background": "#fef8f3",
+                    "soft-gold": "#F2E6C3",
+                    "surface-variant": "#e6e2dd",
+                    "surface-tint": "#5f5e5e",
+                    "secondary-fixed-dim": "#d4c4b0",
+                    "surface-dim": "#ded9d4",
+                    "on-background": "#1d1b19",
+                    "primary-container": "#1c1b1b",
+                    "on-tertiary-fixed-variant": "#574500",
+                    "on-primary": "#ffffff",
+                    "on-primary-fixed": "#1c1b1b",
+                    "surface-bright": "#fef8f3",
+                    "outline-variant": "#c4c7c7",
+                    "primary": "#000000",
+                    "surface-container": "#f2ede8",
+                    "inverse-on-surface": "#f5f0eb",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#6c6150",
+                    "outline": "#747878"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem",
+                    "pill": "9999px"
+            },
+            "spacing": {
+                    "stack-md": "24px",
+                    "container-max": "1280px",
+                    "stack-lg": "48px",
+                    "margin-desktop": "64px",
+                    "unit": "8px",
+                    "stack-sm": "12px",
+                    "margin-mobile": "20px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "display-lg": [
+                            "EB Garamond"
+                    ],
+                    "headline-md": [
+                            "EB Garamond"
+                    ],
+                    "headline-lg": [
+                            "EB Garamond"
+                    ],
+                    "headline-sm": [
+                            "EB Garamond"
+                    ],
+                    "body-lg": [
+                            "Manrope"
+                    ],
+                    "headline-lg-mobile": [
+                            "EB Garamond"
+                    ],
+                    "body-md": [
+                            "Manrope"
+                    ],
+                    "caption": [
+                            "Manrope"
+                    ],
+                    "label-md": [
+                            "Manrope"
+                    ]
+            },
+            "boxShadow": {
+                'ambient': '0 4px 40px rgba(0, 0, 0, 0.05), 0 2px 10px rgba(212, 175, 55, 0.03)',
+                'ambient-hover': '0 8px 50px rgba(0, 0, 0, 0.08), 0 4px 15px rgba(212, 175, 55, 0.05)',
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #fef8f3; color: #1d1b19; }
+        h1, h2, h3, h4, h5, h6, .font-serif { font-family: 'EB Garamond', serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .icon-fill { font-variation-settings: 'FILL' 1; }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex">
+<!-- Shared SideNavBar -->
+<aside class="w-64 bg-surface-container-lowest border-r border-surface-variant flex flex-col h-screen sticky top-0 flex-shrink-0 shadow-ambient z-10">
+<div class="p-6 flex items-center gap-3">
+<div class="bg-surface-container h-10 w-10 rounded-full bg-cover bg-center" data-alt="A small, elegant circular logo placeholder for E&amp;B Hair Lab. The background is a soft beige or nude tone, with subtle gold or warm brown accents. Minimalist and refined, fitting a high-end salon or beauty laboratory aesthetic. Soft, natural lighting effect." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDTSrExxCb5Ohrtz8AZTvpwHvs-arpWp4eDGwc0VatBHIY6x4ZeDbw3k3BARCGxr9mCMTrfflRh5Yn75QHrQllRh8rIJ60FA2784nQkejG1yuRIEihKl18ToDnEpyLKJsRoX-wxGfx8lxkJW3BWpv0qhmBEc1z0nXqyVMXIP_zLbwIYkMrGl1MgLvSq-aSx2Bi14GFvY7V_AGZXzQmLLTQlme8xL9mzaidLHgbmVqzmomv4mRvT03WZDITIs5VsEv80JKzNVUKQ2k8');"></div>
+<div>
+<h1 class="font-serif text-lg font-medium leading-tight text-on-surface">E&amp;B Hair Lab</h1>
+<p class="text-xs text-on-surface-variant font-medium tracking-wider uppercase mt-0.5">Admin</p>
+</div>
+</div>
+<nav class="flex-1 px-4 py-4 space-y-1">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="dashboard">dashboard</span>
+<span class="text-label-md uppercase">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-inverse-on-surface text-primary transition-colors group relative" href="#">
+<span class="material-symbols-outlined icon-fill text-deep-gold" data-icon="inventory_2" data-weight="fill">inventory_2</span>
+<span class="text-label-md uppercase text-primary">Inventory</span>
+<span class="absolute left-0 top-1/2 -translate-y-1/2 w-1 h-5 bg-deep-gold rounded-r-full"></span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="qr_code_scanner">qr_code_scanner</span>
+<span class="text-label-md uppercase">QR Generator</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="local_mall">local_mall</span>
+<span class="text-label-md uppercase">Orders</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="settings">settings</span>
+<span class="text-label-md uppercase">Settings</span>
+</a>
+</nav>
+<div class="p-4 border-t border-surface-variant">
+<button class="flex items-center gap-3 px-3 py-2 w-full text-left text-on-surface-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span class="text-label-md uppercase">Log Out</span>
+</button>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 flex flex-col min-w-0 overflow-x-hidden">
+<!-- Header Section -->
+<header class="px-margin-desktop py-stack-md border-b border-surface-variant bg-surface-container-lowest sticky top-0 z-0">
+<div class="flex justify-between items-end gap-4 max-w-container-max mx-auto">
+<div class="flex flex-col gap-1">
+<p class="text-label-md text-on-surface-variant uppercase tracking-wider">Stock Management</p>
+<h2 class="font-serif text-headline-lg text-on-surface">Wig Inventory</h2>
+</div>
+<button class="bg-primary text-pure-white px-6 py-3 rounded-DEFAULT hover:bg-deep-gold transition-colors flex items-center gap-2 shadow-ambient hover:shadow-ambient-hover">
+<span class="material-symbols-outlined text-[20px]" data-icon="add">add</span>
+<span class="text-label-md uppercase">Add New Wig</span>
+</button>
+</div>
+</header>
+<!-- Content Body -->
+<div class="px-margin-desktop py-stack-lg flex-1 overflow-y-auto max-w-container-max mx-auto w-full">
+<!-- Quick Actions / Stats -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-stack-lg">
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-ambient border border-surface-variant flex flex-col gap-2">
+<p class="text-label-md text-on-surface-variant uppercase">Total Units</p>
+<p class="font-serif text-display-lg text-on-surface leading-none">145</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-ambient border border-surface-variant flex flex-col gap-2">
+<p class="text-label-md text-on-surface-variant uppercase">Available</p>
+<p class="font-serif text-display-lg text-on-surface leading-none">89</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-ambient border border-surface-variant flex flex-col gap-2 relative overflow-hidden">
+<div class="absolute right-0 top-0 bottom-0 w-2 bg-deep-gold opacity-20"></div>
+<p class="text-label-md text-on-surface-variant uppercase">Sold (30 Days)</p>
+<p class="font-serif text-display-lg text-on-surface leading-none">56</p>
+</div>
+</div>
+<!-- Table Tools -->
+<div class="flex flex-wrap gap-4 justify-between items-center mb-6">
+<div class="relative w-full max-w-md">
+<span class="material-symbols-outlined absolute left-0 bottom-3 text-outline" data-icon="search">search</span>
+<input class="w-full pl-8 pr-4 py-2 bg-transparent border-0 border-b border-soft-gold focus:border-deep-gold focus:ring-0 text-body-md placeholder:text-on-surface-variant/50 placeholder:text-label-md transition-colors" placeholder="SEARCH BY ID, STYLE OR COLOR" type="text"/>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center gap-2 px-4 py-2 border border-primary text-primary rounded-DEFAULT hover:bg-inverse-on-surface transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="filter_list">filter_list</span>
+<span class="text-label-md uppercase">Filter</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2 border border-primary text-primary rounded-DEFAULT hover:bg-inverse-on-surface transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="sort">sort</span>
+<span class="text-label-md uppercase">Sort</span>
+</button>
+</div>
+</div>
+<!-- Inventory Table -->
+<div class="bg-surface-container-lowest rounded-lg shadow-ambient border border-surface-variant overflow-hidden">
+<table class="w-full text-left border-collapse">
+<thead class="bg-inverse-on-surface border-b border-surface-variant">
+<tr>
+<th class="px-6 py-4 text-label-md text-on-surface-variant uppercase font-semibold">Wig ID</th>
+<th class="px-6 py-4 text-label-md text-on-surface-variant uppercase font-semibold">Style Name</th>
+<th class="px-6 py-4 text-label-md text-on-surface-variant uppercase font-semibold">Length</th>
+<th class="px-6 py-4 text-label-md text-on-surface-variant uppercase font-semibold">Color</th>
+<th class="px-6 py-4 text-label-md text-on-surface-variant uppercase font-semibold">Status</th>
+<th class="px-6 py-4 text-label-md text-on-surface-variant uppercase font-semibold text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-variant text-body-md text-on-surface">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low transition-colors group cursor-pointer">
+<td class="px-6 py-4 font-medium">EB-001</td>
+<td class="px-6 py-4 font-serif text-lg">The Amina Unit</td>
+<td class="px-6 py-4 text-on-surface-variant">22"</td>
+<td class="px-6 py-4 text-on-surface-variant">Natural Black</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-3 py-1 rounded-pill bg-inverse-on-surface text-on-surface text-xs font-semibold uppercase tracking-wider border border-surface-variant">In Stock</span>
+</td>
+<td class="px-6 py-4 text-right">
+<button class="text-on-surface-variant hover:text-deep-gold transition-colors p-2 rounded-full hover:bg-inverse-on-surface" title="Generate QR">
+<span class="material-symbols-outlined" data-icon="qr_code_2">qr_code_2</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors p-2 rounded-full hover:bg-inverse-on-surface ml-1">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low transition-colors group cursor-pointer">
+<td class="px-6 py-4 font-medium">EB-042</td>
+<td class="px-6 py-4 font-serif text-lg">Chloe Bob</td>
+<td class="px-6 py-4 text-on-surface-variant">12"</td>
+<td class="px-6 py-4 text-on-surface-variant">Honey Blonde Highlights</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-3 py-1 rounded-pill bg-surface text-on-surface-variant text-xs font-semibold uppercase tracking-wider border border-surface-variant opacity-70">Sold</span>
+</td>
+<td class="px-6 py-4 text-right">
+<button class="text-on-surface-variant hover:text-deep-gold transition-colors p-2 rounded-full hover:bg-inverse-on-surface" title="Generate QR">
+<span class="material-symbols-outlined" data-icon="qr_code_2">qr_code_2</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors p-2 rounded-full hover:bg-inverse-on-surface ml-1">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low transition-colors group cursor-pointer">
+<td class="px-6 py-4 font-medium">EB-087</td>
+<td class="px-6 py-4 font-serif text-lg">Sienna Wave</td>
+<td class="px-6 py-4 text-on-surface-variant">26"</td>
+<td class="px-6 py-4 text-on-surface-variant">Chocolate Brown</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-3 py-1 rounded-pill bg-soft-gold/30 text-tertiary-container text-xs font-semibold uppercase tracking-wider border border-soft-gold">In Production</span>
+</td>
+<td class="px-6 py-4 text-right">
+<button class="text-on-surface-variant hover:text-deep-gold transition-colors p-2 rounded-full hover:bg-inverse-on-surface" title="Generate QR">
+<span class="material-symbols-outlined" data-icon="qr_code_2">qr_code_2</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors p-2 rounded-full hover:bg-inverse-on-surface ml-1">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low transition-colors group cursor-pointer">
+<td class="px-6 py-4 font-medium">EB-112</td>
+<td class="px-6 py-4 font-serif text-lg">The Luxe Straight</td>
+<td class="px-6 py-4 text-on-surface-variant">30"</td>
+<td class="px-6 py-4 text-on-surface-variant">Jet Black</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-3 py-1 rounded-pill bg-inverse-on-surface text-on-surface text-xs font-semibold uppercase tracking-wider border border-surface-variant">In Stock</span>
+</td>
+<td class="px-6 py-4 text-right">
+<button class="text-on-surface-variant hover:text-deep-gold transition-colors p-2 rounded-full hover:bg-inverse-on-surface" title="Generate QR">
+<span class="material-symbols-outlined" data-icon="qr_code_2">qr_code_2</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors p-2 rounded-full hover:bg-inverse-on-surface ml-1">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Pagination -->
+<div class="px-6 py-4 border-t border-surface-variant flex items-center justify-between bg-surface-container-lowest">
+<span class="text-caption text-on-surface-variant">Showing 1 to 4 of 145 entries</span>
+<div class="flex gap-1">
+<button class="p-1 rounded text-outline hover:text-primary transition-colors disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="px-3 py-1 rounded text-caption font-medium bg-inverse-on-surface text-primary">1</button>
+<button class="px-3 py-1 rounded text-caption font-medium text-on-surface-variant hover:bg-surface-container">2</button>
+<button class="px-3 py-1 rounded text-caption font-medium text-on-surface-variant hover:bg-surface-container">3</button>
+<span class="px-2 py-1 text-on-surface-variant">...</span>
+<button class="p-1 rounded text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

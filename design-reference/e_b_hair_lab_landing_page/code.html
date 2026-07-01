@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>E&amp;B Hair Lab - Handmade Elegance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed": "#f0e0cb",
+                        "primary-fixed": "#e5e2e1",
+                        "tertiary-container": "#cca730",
+                        "surface-container-low": "#f8f3ee",
+                        "secondary-container": "#eeddc8",
+                        "on-primary-fixed": "#1c1b1b",
+                        "on-tertiary-container": "#4f3e00",
+                        "background": "#fef8f3",
+                        "primary-container": "#1c1b1b",
+                        "surface-container-high": "#ece7e2",
+                        "surface-container": "#f2ede8",
+                        "error-container": "#ffdad6",
+                        "on-primary-container": "#858383",
+                        "surface": "#fef8f3",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "pure-white": "#FFFFFF",
+                        "inverse-primary": "#c8c6c5",
+                        "outline-variant": "#c4c7c7",
+                        "on-background": "#1d1b19",
+                        "secondary": "#685d4c",
+                        "tertiary": "#735c00",
+                        "error": "#ba1a1a",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#f5f0eb",
+                        "secondary-fixed-dim": "#d4c4b0",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "on-secondary-container": "#6c6150",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#e6e2dd",
+                        "surface-tint": "#5f5e5e",
+                        "on-tertiary-fixed": "#241a00",
+                        "on-primary-fixed-variant": "#474746",
+                        "tertiary-fixed-dim": "#e9c349",
+                        "on-surface-variant": "#444748",
+                        "tertiary-fixed": "#ffe088",
+                        "on-secondary": "#ffffff",
+                        "primary": "#000000",
+                        "on-surface": "#1d1b19",
+                        "inverse-surface": "#32302d",
+                        "soft-gold": "#F2E6C3",
+                        "outline": "#747878",
+                        "deep-gold": "#B38F2D",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#ded9d4",
+                        "surface-container-highest": "#e6e2dd",
+                        "surface-bright": "#fef8f3",
+                        "on-secondary-fixed": "#221a0d",
+                        "on-secondary-fixed-variant": "#504536"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "stack-md": "24px",
+                        "stack-lg": "48px",
+                        "unit": "8px",
+                        "margin-desktop": "64px",
+                        "stack-sm": "12px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["EB Garamond", "serif"],
+                        "display-lg": ["EB Garamond", "serif"],
+                        "body-md": ["Manrope", "sans-serif"],
+                        "label-md": ["Manrope", "sans-serif"],
+                        "body-lg": ["Manrope", "sans-serif"],
+                        "headline-lg-mobile": ["EB Garamond", "serif"],
+                        "headline-lg": ["EB Garamond", "serif"],
+                        "caption": ["Manrope", "sans-serif"],
+                        "headline-sm": ["EB Garamond", "serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .shadow-ambient {
+            box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.05), 0 0 20px -5px rgba(212, 175, 55, 0.03);
+        }
+        .shadow-ambient-hover:hover {
+            box-shadow: 0 15px 50px -10px rgba(0, 0, 0, 0.08), 0 0 30px -5px rgba(212, 175, 55, 0.05);
+            transform: translateY(-2px);
+            transition: all 0.3s ease;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden min-h-screen flex flex-col relative">
+<!-- Top Navigation (Shared Component Integration) -->
+<header class="sticky top-0 z-50 bg-pure-white/90 backdrop-blur-md border-b border-surface-container-high transition-all duration-300">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop h-20 flex items-center justify-between">
+<!-- Mobile Menu Icon -->
+<button aria-label="Menu" class="md:hidden text-primary p-2 -ml-2">
+<span class="material-symbols-outlined" style="font-size: 24px;">menu</span>
+</button>
+<!-- Logo -->
+<a class="text-primary font-headline-md text-headline-sm md:text-headline-md tracking-tight font-medium hover:opacity-80 transition-opacity" href="#">
+                E&amp;B Hair Lab
+            </a>
+<!-- Desktop Nav -->
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-on-surface hover:text-deep-gold transition-colors uppercase tracking-widest relative after:content-[''] after:absolute after:w-0 after:h-px after:bg-deep-gold after:bottom-0 after:left-0 hover:after:w-full after:transition-all after:duration-300" href="#">Shop</a>
+<a class="font-label-md text-label-md text-on-surface hover:text-deep-gold transition-colors uppercase tracking-widest" href="#lab">The Lab</a>
+<a class="font-label-md text-label-md text-on-surface hover:text-deep-gold transition-colors uppercase tracking-widest" href="#transformations">Transformations</a>
+</nav>
+<!-- Actions -->
+<div class="flex items-center gap-4">
+<button class="hidden md:flex font-label-md text-label-md text-primary bg-transparent border border-primary px-6 py-2 rounded hover:bg-inverse-on-surface transition-colors uppercase tracking-widest">
+                    Book Consult
+                </button>
+<button aria-label="Cart" class="text-primary p-2 hover:bg-surface-container rounded-full transition-colors relative">
+<span class="material-symbols-outlined" style="font-size: 24px;">shopping_bag</span>
+<span class="absolute top-1 right-1 w-2 h-2 bg-deep-gold rounded-full"></span>
+</button>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative w-full h-[751px] min-h-[600px] flex items-center justify-center bg-surface-container overflow-hidden">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center bg-no-repeat" data-alt="A high-fashion, editorial close-up of a model wearing a luxurious, handmade human hair wig, focusing intimately on the impeccably natural hairline blending with skin. The lighting is soft, warm, and cinematic, illuminating the meticulously crafted individual strands of hair against a creamy, minimalist background. The aesthetic is high-end, sophisticated, and clean, featuring a nude and soft black color palette with subtle golden undertones that reflect premium beauty standards. The mood is elegant, calm, and exclusive." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCqWIaIC0KxnkJ7ImbAIUdosU3gc1pJvOJQdIdwa-UzmSInqYRtGVWQT9kNRxH0lBJHZCVqM3XMtDOIZTnS2Fo0UO1_Ki2HG3V6oWL1lkiXHLf8Ij1szPnF6aaCdUc49cZZbxqHXCNKtka5c_6OGjq0Y0JpzGLSxc2JsnZ2FiFfq4NrNZVd_3q_iuhvELUrCZkBR7vVwbRaEAkNO0bAwd2Ip0gvxZC3_tTUugnDCOSJNZg0Y17D-s3wT6n3rVDgPBIMtuqvpvq0AQs');">
+</div>
+<!-- Gradient Overlay for text readability -->
+<div class="absolute inset-0 bg-gradient-to-r from-pure-white/80 via-pure-white/40 to-transparent"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="col-span-1 md:col-span-6 lg:col-span-5 flex flex-col gap-stack-md pt-12 md:pt-0">
+<div class="flex flex-col gap-unit">
+<span class="font-label-md text-deep-gold uppercase tracking-widest text-sm">The 2024 Collection</span>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-primary leading-tight">
+                        Handmade Elegance. Naturally Yours.
+                    </h1>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">
+                    Premium human hair wigs crafted for the modern woman. Experience the seamless blend of meticulous artistry and effortless beauty.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 mt-4">
+<button class="bg-primary text-pure-white font-label-md text-label-md uppercase tracking-widest px-8 py-4 rounded hover:bg-inverse-surface transition-transform hover:scale-[1.02] duration-300">
+                        Shop the Collection
+                    </button>
+<button class="bg-transparent border border-primary text-primary font-label-md text-label-md uppercase tracking-widest px-8 py-4 rounded flex items-center justify-center gap-2 hover:bg-inverse-on-surface transition-colors">
+<span class="material-symbols-outlined" style="font-size: 20px;">chat</span>
+                        Consult via WhatsApp
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Brand Values -->
+<section class="w-full bg-pure-white py-stack-lg border-b border-surface-container-high">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+<div class="flex flex-col items-center gap-4">
+<div class="w-16 h-16 rounded-full bg-inverse-on-surface flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-size: 32px;">verified</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">100% Human Hair</h3>
+<p class="font-body-md text-on-surface-variant text-sm px-4">Ethically sourced, virgin hair providing unparalleled softness and longevity.</p>
+</div>
+</div>
+<div class="flex flex-col items-center gap-4">
+<div class="w-16 h-16 rounded-full bg-inverse-on-surface flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-size: 32px;">auto_awesome</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Natural Finish</h3>
+<p class="font-body-md text-on-surface-variant text-sm px-4">HD lace and pre-plucked hairlines designed to melt flawlessly into your skin.</p>
+</div>
+</div>
+<div class="flex flex-col items-center gap-4">
+<div class="w-16 h-16 rounded-full bg-inverse-on-surface flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-size: 32px;">local_shipping</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Fast Delivery</h3>
+<p class="font-body-md text-on-surface-variant text-sm px-4">Secure, insured worldwide shipping direct from our artisan studio to your door.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Gallery -->
+<section class="w-full bg-background py-margin-desktop">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-stack-md gap-4">
+<div class="flex flex-col gap-2">
+<h2 class="font-headline-md text-headline-md text-primary">Featured Gallery</h2>
+<p class="font-body-md text-on-surface-variant">Curated selections of our finest handmade pieces.</p>
+</div>
+<a class="font-label-md text-label-md text-primary uppercase tracking-widest border-b border-primary pb-1 hover:text-deep-gold hover:border-deep-gold transition-colors" href="#">
+                    View All Styles
+                </a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Product Card 1 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] bg-surface-container rounded overflow-hidden shadow-ambient mb-4">
+<img alt="Product Image" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A stunning portrait of a model showcasing a sleek, long, jet-black handmade human hair wig in a brightly lit, minimalist studio setting. The wig is styled straight with a perfect, undetectable lace front hairline. The lighting is soft and even, highlighting the healthy sheen of the hair against a warm nude beige background. The overall aesthetic is editorial, luxurious, and highly polished, adhering strictly to a refined light-mode color palette of pure white, soft black, and subtle beige." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSBZJJLxIQSnlqF_E0dMu2Usr7YUVYqN2-lxySUKCxzeHg1vwhw4JHwrg-d4GqnOku_q5mCUQFaXplEhKPrQRc4mqmiscfzjFfg4sqJlyqkQMpjm3GE2S1be7kgLYrfTxWrO3YUD9h7C-AmU7HUxBStiAULpAN0SaOiXdyzOWhIJ0o5nu1DNVWRfCouny3NzT-IM9j5vAQyOnbRY-hRXy1FgguO05NkdTROjyplj4T2TVnYI-y8jxgP_NCEe5QFjZECzVvRi_Kkxc"/>
+<div class="absolute top-4 left-4 bg-inverse-on-surface text-primary font-label-md text-caption px-3 py-1 rounded-full uppercase tracking-wider backdrop-blur-sm">
+                            Handmade
+                        </div>
+</div>
+<div class="text-center">
+<h3 class="font-headline-sm text-lg text-primary mb-1">The 'Amina' Unit</h3>
+<p class="font-label-md text-deep-gold">$450.00</p>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] bg-surface-container rounded overflow-hidden shadow-ambient mb-4">
+<img alt="Product Image" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="An elegant, editorial-style photograph featuring a voluminous, bouncy body-wave human hair wig in a rich chocolate brown shade, worn by a mannequin or model. The focus is on the luxurious texture and movement of the hair. The background is a clean, muted off-white, illuminated by high-key, sophisticated studio lighting that creates soft, atmospheric shadows. The image perfectly embodies a premium beauty aesthetic with a serene, exclusive vibe and a cohesive warm-neutral color scheme." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBV0ffXdKwL1eLo3KwjQSp7Tv5rd7ZcZVpGANeN2xUTFAsTKwjpejsy0qN3PEAON91OFYLf2nk9CevYS2F4n0stfxiNUFjjMmTUbVuRnIeHbd3R8BAqDQlsI_SzojBVPxACW0zvosiGfVI5VNTRcBDL5MMftOKlY2s8bsMTxsIW8tVB5grFpf2UTQogVxIlE88S5KfsAciO100LmCq582mB8WbXxLmEYyTIb_B0BHzTRBa8RhhQIMW09Q4fkoUmWvydcQgysCcf_Tc"/>
+<div class="absolute top-4 left-4 bg-inverse-on-surface text-primary font-label-md text-caption px-3 py-1 rounded-full uppercase tracking-wider backdrop-blur-sm">
+                            Best Seller
+                        </div>
+</div>
+<div class="text-center">
+<h3 class="font-headline-sm text-lg text-primary mb-1">The 'Chloe' Unit</h3>
+<p class="font-label-md text-deep-gold">$520.00</p>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] bg-surface-container rounded overflow-hidden shadow-ambient mb-4">
+<img alt="Product Image" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A close-up, high-fashion shot of a chic, blunt-cut bob human hair wig in an ash blonde color with subtle rooted highlights. The image highlights the precision of the cut and the flawless lace melt on the scalp. Set against a pure white, minimalist gallery-like background with delicate lighting that emphasizes the hair's silky texture. The visual style is modern, clinical yet warm, utilizing a restrained palette of blondes, whites, and soft shadow tones to convey high-end craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJ407KNENE_wxxqm9869yGasOcCf_2EAZFAPKssuENWaK-tBcYFOzQLa0GFeC7eT7yCEFgDIrpwl044JCBHbFlr7rRBytSVSJZNHbc7FfOtnW3pUHoBUmVF4NLxDs9-STiOeBbFDkxi7jHw1pap4PZhT8ggCWn5lRhGGE00qhRJrWQpT0vyLmUipDrsD-af2bRZ74U2_jcf0mB9fyZzy4bfxpM2Snxr7IvAlQ2wUcxiRtrWgH-Z6XC3SwiQJRDf-SibG-8IpIvbfY"/>
+<div class="absolute top-4 left-4 bg-inverse-on-surface text-primary font-label-md text-caption px-3 py-1 rounded-full uppercase tracking-wider backdrop-blur-sm">
+                            Handmade
+                        </div>
+</div>
+<div class="text-center">
+<h3 class="font-headline-sm text-lg text-primary mb-1">The 'Simone' Unit</h3>
+<p class="font-label-md text-deep-gold">$390.00</p>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] bg-surface-container rounded overflow-hidden shadow-ambient mb-4">
+<img alt="Product Image" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A sophisticated beauty portrait displaying a deep, curly textured human hair wig that exudes natural volume and vitality. The tight, defined curls catch soft, warm lighting in a pristine, minimalist studio environment. The background is a pale, creamy beige, allowing the deep tones of the hair to stand out prominently. The photography style is editorial and luxurious, capturing the essence of premium hair artistry within a calm, refined, and exclusive light-mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQgwHu45VgGvujk7Z0rkWGxuQRRKU1DdD7Udfy4G_Nc6Lp1EzA6Ny859HOvFc3JzH5RNWLDLEC5w0cg9QIylGhzz6SrlodBQInlY8mWjQ86vxUsZxXRBN3UVZXzNLaHZ6S6d59JCOjfCxic_ukjFAzUweziSaeF1V8grD-qP9iRO_xFytJXgK8N9c143YHg4hu1tbAgf8B1j1Ti77p7hEeHZ2rKZ7oYZGhx7fTYLFlrdOHSYo-Cbl0n9dYNB9e_5yZ2-HwuhEusRY"/>
+</div>
+<div class="text-center">
+<h3 class="font-headline-sm text-lg text-primary mb-1">The 'Zara' Unit</h3>
+<p class="font-label-md text-deep-gold">$480.00</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Floating WhatsApp CTA -->
+<a aria-label="Chat on WhatsApp" class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-pure-white p-4 rounded-full shadow-ambient hover:scale-110 transition-transform duration-300 flex items-center justify-center group" href="#">
+<span class="material-symbols-outlined" style="font-size: 32px;">chat</span>
+<!-- Tooltip -->
+<span class="absolute right-full mr-4 bg-primary text-pure-white font-label-md text-xs px-3 py-2 rounded whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
+            Direct to Stylist
+        </span>
+</a>
+<!-- Footer -->
+<footer class="w-full bg-primary text-pure-white py-margin-desktop mt-auto">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-stack-lg">
+<div class="col-span-1 md:col-span-4 flex flex-col gap-6">
+<a class="font-headline-md text-headline-sm text-pure-white tracking-tight" href="#">E&amp;B Hair Lab</a>
+<p class="font-body-md text-outline-variant max-w-sm text-sm">
+                    Elevating personal style through meticulously crafted, handmade human hair wigs. Where science meets art in hair design.
+                </p>
+</div>
+<div class="col-span-1 sm:col-span-6 md:col-span-4 flex flex-col gap-4">
+<h4 class="font-label-md text-sm uppercase tracking-widest text-deep-gold mb-2">Explore</h4>
+<nav class="flex flex-col gap-3">
+<a class="font-body-md text-sm text-outline-variant hover:text-pure-white transition-colors" href="#">Shop All Collections</a>
+<a class="font-body-md text-sm text-outline-variant hover:text-pure-white transition-colors" href="#">Custom Orders</a>
+<a class="font-body-md text-sm text-outline-variant hover:text-pure-white transition-colors" href="#">Hair Care Guide</a>
+<a class="font-body-md text-sm text-outline-variant hover:text-pure-white transition-colors" href="#">FAQ &amp; Shipping</a>
+</nav>
+</div>
+<div class="col-span-1 sm:col-span-6 md:col-span-4 flex flex-col gap-4">
+<h4 class="font-label-md text-sm uppercase tracking-widest text-deep-gold mb-2">Connect</h4>
+<div class="flex gap-4 mb-4">
+<a class="text-outline-variant hover:text-pure-white transition-colors" href="#"><span class="material-symbols-outlined">photo_camera</span></a>
+<a class="text-outline-variant hover:text-pure-white transition-colors" href="#"><span class="material-symbols-outlined">play_circle</span></a>
+</div>
+<p class="font-body-md text-xs text-outline-variant">
+                    A proud partner of <a class="text-deep-gold hover:underline" href="#">AfricanWigs.com</a>
+</p>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mt-stack-lg pt-8 border-t border-inverse-surface flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-body-md text-xs text-outline-variant">© 2024 E&amp;B Hair Lab. All rights reserved.</p>
+<div class="flex gap-4">
+<a class="font-body-md text-xs text-outline-variant hover:text-pure-white transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-md text-xs text-outline-variant hover:text-pure-white transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</body></html>

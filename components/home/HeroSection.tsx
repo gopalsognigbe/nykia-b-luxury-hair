@@ -27,18 +27,27 @@ const secondaryLinkClasses = cn(
 
 import { whatsAppUrl } from "@/lib/site-config";
 
-const HERO_IMAGE = "/images/hero/hero-collection.jpg";
+const HERO_DESKTOP = "/images/hero/hero-desktop.jpg";
+const HERO_MOBILE = "/images/hero/hero-mobile.jpg";
 
 export default function HeroSection(_props: HeroSectionProps) {
   return (
     <section className="relative flex min-h-[600px] h-[751px] w-full items-center overflow-hidden bg-surface-container-low md:h-[870px]">
       <Image
-        src={HERO_IMAGE}
-        alt="Three models showcasing premium handcrafted luxury wigs"
+        src={HERO_DESKTOP}
+        alt="Elegant woman wearing a Nykia B Luxury Hair handcrafted wig"
         fill
         priority
         sizes="100vw"
-        className="object-cover object-center"
+        className="hidden object-cover object-top md:block"
+      />
+      <Image
+        src={HERO_MOBILE}
+        alt="Elegant woman wearing a Nykia B Luxury Hair handcrafted wig"
+        fill
+        priority
+        sizes="100vw"
+        className="object-cover object-top md:hidden"
       />
 
       {/* Soft gradient veil — light enough to let the portrait breathe */}

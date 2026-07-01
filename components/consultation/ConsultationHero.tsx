@@ -2,6 +2,7 @@
 
 import { Container } from "@/components/ui/Container";
 import { MessageCircle } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 
 interface ConsultationHeroProps {}
@@ -10,9 +11,9 @@ function cn(...classes: (string | false | undefined)[]) {
   return classes.filter(Boolean).join(" ");
 }
 
-const HERO_IMAGE = "/images/consultation/hero.jpg";
+const HERO_IMAGE = "/images/consultation/consultation-hero.jpg";
 const HERO_ALT =
-  "Elegant woman wearing a Nykia B luxury wig — consultation page hero";
+  "Personal Nykia B Luxury Hair consultation — find your perfect piece";
 
 import { whatsAppUrl } from "@/lib/site-config";
 
@@ -64,11 +65,13 @@ export default function ConsultationHero(_props: ConsultationHeroProps) {
             </div>
           </div>
 
-          <div className="relative aspect-[16/9] overflow-hidden rounded-lg bg-secondary-container lg:aspect-[4/5]">
-            <img
+          <div className="relative aspect-[4/5] overflow-hidden rounded-lg bg-secondary-container md:aspect-auto md:h-full md:min-h-[480px]">
+            <Image
               src={HERO_IMAGE}
               alt={HERO_ALT}
-              className="absolute inset-0 h-full w-full object-cover object-center"
+              fill
+              sizes="(max-width: 768px) 100vw, 50vw"
+              className="object-cover rounded-lg"
             />
           </div>
         </div>

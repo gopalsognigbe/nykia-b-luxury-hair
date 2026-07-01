@@ -48,16 +48,16 @@ export const products: Product[] = [
     badges: ["HANDMADE"],
     stockStatus: "IN STOCK",
     images: [
-      "/images/products/the-amina-unit-front.png",
-      "/images/products/the-amina-unit-hairline.png",
-      "/images/products/the-amina-unit-lace.png",
-      "/images/products/the-amina-unit-texture.png",
+      "/images/products/amina-unit-main.jpg",
+      "/images/products/amina-unit-hairline.jpg",
+      "/images/products/amina-unit-texture.jpg",
+      "/images/products/amina-unit-side.jpg",
     ],
     imageLabels: [
       "The Amina Unit — Front View",
       "The Amina Unit — Hairline Detail",
-      "The Amina Unit — Lace Detail",
       "The Amina Unit — Texture Detail",
+      "The Amina Unit — Side Profile",
     ],
     description:
       "A masterpiece of subtle elegance. The Amina Unit offers unparalleled naturalness with its ultra-fine HD invisible lace and meticulous hand-tied construction. Designed for the modern sophisticate seeking a flawless, undetectable hairline.",
@@ -76,16 +76,12 @@ export const products: Product[] = [
     badges: ["PRE-PLUCKED"],
     stockStatus: "IN STOCK",
     images: [
-      "/images/products/the-chloe-bob-front.png",
-      "/images/products/the-chloe-bob-hairline.png",
-      "/images/products/the-chloe-bob-lace.png",
-      "/images/products/the-chloe-bob-texture.png",
+      "/images/products/chloe-bob-main.jpg",
+      "/images/products/chloe-bob-side.jpg",
     ],
     imageLabels: [
       "The Chloe Bob — Front View",
-      "The Chloe Bob — Hairline Detail",
-      "The Chloe Bob — Lace Detail",
-      "The Chloe Bob — Texture Detail",
+      "The Chloe Bob — Side View",
     ],
     description:
       "A sharp 12-inch bob in honey blonde with a meticulously pre-plucked hairline. Effortlessly chic and ready to wear.",
@@ -104,16 +100,12 @@ export const products: Product[] = [
     badges: ["BESPOKE", "WAVY"],
     stockStatus: "MADE TO ORDER",
     images: [
-      "/images/products/the-sienna-wave-front.png",
-      "/images/products/the-sienna-wave-hairline.png",
-      "/images/products/the-sienna-wave-lace.png",
-      "/images/products/the-sienna-wave-texture.png",
+      "/images/products/sienna-wave-main.jpg",
+      "/images/products/sienna-wave-texture.jpg",
     ],
     imageLabels: [
       "The Sienna Wave — Front View",
-      "The Sienna Wave — Hairline Detail",
-      "The Sienna Wave — Lace Detail",
-      "The Sienna Wave — Texture Detail",
+      "The Sienna Wave — Wave Texture Detail",
     ],
     description:
       "A bespoke 26-inch wavy unit in rich chocolate brown. Custom-crafted for volume, movement, and red-carpet elegance.",
@@ -131,18 +123,8 @@ export const products: Product[] = [
     price: 480,
     badges: ["PREMIUM SILK"],
     stockStatus: "IN STOCK",
-    images: [
-      "/images/products/the-luxe-straight-front.png",
-      "/images/products/the-luxe-straight-hairline.png",
-      "/images/products/the-luxe-straight-lace.png",
-      "/images/products/the-luxe-straight-texture.png",
-    ],
-    imageLabels: [
-      "The Luxe Straight — Front View",
-      "The Luxe Straight — Hairline Detail",
-      "The Luxe Straight — Lace Detail",
-      "The Luxe Straight — Texture Detail",
-    ],
+    images: ["/images/products/luxe-straight-main.jpg"],
+    imageLabels: ["The Luxe Straight — Front View"],
     description:
       "A show-stopping 30-inch jet black unit in premium silk. Mirror-like shine and impeccable smoothness for the ultimate statement.",
   },

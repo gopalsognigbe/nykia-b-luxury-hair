@@ -30,7 +30,7 @@ export const collections: Collection[] = [
       "Our finest unprocessed virgin hair, ethically sourced and carefully selected for texture consistency, strength, and longevity. The foundation of every Nykia B handcrafted piece.",
     href: "/shop?collection=raw",
     icon: "Layers",
-    image: "/images/collections/the-raw-collection.jpg",
+    image: "/images/collections/raw-collection.jpg",
     imageAlt: "Premium raw virgin hair bundle on warm beige background",
   },
   {
@@ -42,7 +42,7 @@ export const collections: Collection[] = [
       "Ultra-thin HD invisible lace that melts seamlessly into any skin tone. Hand-tied strand by strand by our master artisans for a completely undetectable natural hairline.",
     href: "/shop?collection=lace",
     icon: "Gem",
-    image: "/images/collections/bespoke-wigs.jpg",
+    image: "/images/collections/hd-lace-frontals.jpg",
     imageAlt: "HD lace frontal wig with natural hairline on display",
   },
   {
@@ -54,7 +54,7 @@ export const collections: Collection[] = [
       "Made-to-order wigs crafted to your exact specifications — length, density, texture, color, and cap construction. Every detail tailored to you, every strand placed with intention.",
     href: "/shop?collection=bespoke",
     icon: "Scissors",
-    image: "/images/collections/hd-lace-frontals.jpg",
+    image: "/images/collections/bespoke-wigs.jpg",
     imageAlt: "Custom handcrafted bespoke wig being crafted by artisan",
   },
   {
@@ -79,7 +79,7 @@ export const collections: Collection[] = [
     href: "/medical-collection",
     icon: "Heart",
     comingSoon: true,
-    image: "/images/home/built-on-trust.jpg",
+    image: "/images/collections/medical-collection.jpg",
     imageAlt: "Soft natural wig for medical use on elegant display",
   },
 ];

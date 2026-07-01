@@ -1,6 +1,7 @@
 // Section: What We Discuss — Consultation Page
 
 import { Container } from "@/components/ui/Container";
+import Image from "next/image";
 import Section from "@/components/ui/Section";
 import {
   Eye,
@@ -14,8 +15,9 @@ import {
 
 interface WhatWeDiscussProps {}
 
-const ARTISAN_IMAGE = "/images/consultation/artisan.jpg";
-const ARTISAN_ALT = "Nykia B artisan handcrafting a wig — consultation detail";
+const ARTISAN_IMAGE = "/images/brand/quality-inspection.jpg";
+const ARTISAN_ALT =
+  "Nykia B artisan inspecting a handcrafted wig for quality";
 
 interface Topic {
   icon: LucideIcon;
@@ -125,10 +127,12 @@ export default function WhatWeDiscuss(_props: WhatWeDiscussProps) {
           </div>
 
           <div className="relative aspect-[3/4] overflow-hidden rounded-lg bg-secondary-container">
-            <img
+            <Image
               src={ARTISAN_IMAGE}
               alt={ARTISAN_ALT}
-              className="absolute inset-0 h-full w-full object-cover object-center"
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover object-center"
             />
           </div>
         </div>

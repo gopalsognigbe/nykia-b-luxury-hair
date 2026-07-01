@@ -10,7 +10,7 @@ interface BrandStoryStripProps {}
 const textLinkClasses =
   "inline-flex font-body text-label-md text-primary underline decoration-primary underline-offset-4 transition-colors hover:text-deep-gold hover:decoration-deep-gold";
 
-const STORY_IMAGE = "/images/home/built-on-trust.png";
+const STORY_IMAGE = "/images/brand/artisan-hands.jpg";
 
 export default function BrandStoryStrip(_props: BrandStoryStripProps) {
   return (

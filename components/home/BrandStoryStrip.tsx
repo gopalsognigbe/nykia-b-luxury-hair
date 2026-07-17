@@ -33,14 +33,15 @@ export default function BrandStoryStrip(_props: BrandStoryStripProps) {
             </h2>
             <div className="flex flex-col gap-stack-sm font-body text-body-md text-on-surface-variant">
               <p>
-                Founded by an American entrepreneur living in West Africa, Nykia
-                B Luxury Hair was built on a simple mission: premium handcrafted
-                wigs you can buy with complete confidence.
+                Nykia B Luxury Hair creates premium handcrafted human hair wigs
+                made by skilled artisans using carefully selected materials.
+                Every wig is individually crafted, inspected, and finished to
+                meet our quality standards before reaching our customers.
               </p>
               <p>
-                Every piece is handcrafted by skilled artisans, carefully
-                inspected before it ships — because when you invest in luxury,
-                you deserve to receive exactly what you paid for.
+                We believe true luxury is measured by consistency,
+                craftsmanship, and the confidence you feel every time you wear
+                our pieces.
               </p>
               <p>
                 We&apos;re not trying to be the biggest wig company. We&apos;re

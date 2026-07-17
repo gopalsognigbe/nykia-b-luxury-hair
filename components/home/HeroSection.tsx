@@ -70,8 +70,9 @@ export default function HeroSection(_props: HeroSectionProps) {
               Unveiling the True You
             </h1>
             <p className="max-w-md font-body text-body-lg text-on-surface-variant">
-              Premium handcrafted wigs, crafted with integrity, for women who
-              deserve confidence without compromise.
+              Premium handcrafted human hair wigs, individually crafted and
+              inspected to meet our quality standards — for women who deserve
+              confidence without compromise.
             </p>
             <div className="flex flex-col gap-stack-sm sm:flex-row sm:items-center">
               <Link href="/shop" className={primaryLinkClasses}>

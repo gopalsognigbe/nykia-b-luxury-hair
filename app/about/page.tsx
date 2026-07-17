@@ -39,29 +39,36 @@ export default function AboutPage() {
               At Nykia B Luxury Hair, we believe luxury begins with trust.
             </p>
             <p>
-              Founded by an American entrepreneur living in West Africa, Nykia
-              B Luxury Hair was created with a simple mission: to provide
+              Nykia B Luxury Hair was created with a simple mission: to provide
               premium handcrafted wigs that customers can purchase with complete
               confidence.
             </p>
             <p>
-              After spending several years living and working throughout West
-              Africa, our founder discovered an extraordinary community of
-              talented artisans whose craftsmanship deserved to be introduced to
-              a broader audience. What began as conversations with experienced
-              wig makers and entrepreneurs soon grew into a shared vision of
-              creating a brand built on quality, integrity, and opportunity.
-            </p>
-            <p>
-              The name Nykia B carries deep personal meaning. Named after the
-              founder&apos;s first-born daughter, the brand represents a
-              commitment to building something lasting, meaningful, and worthy of
-              the people it serves. Just as she was his first child, Nykia B
-              represents his first business built entirely from the heart in
-              West Africa. Every product reflects that same level of dedication,
-              pride, and commitment to excellence.
+              Nykia B is committed to handcrafted quality rather than mass
+              production. We work with skilled artisans and carefully selected
+              production partners to create premium human hair wigs with
+              exceptional craftsmanship, attention to detail, and lasting
+              beauty. Every wig undergoes quality inspection before shipment.
             </p>
           </div>
+
+          <div className="flex flex-col items-center gap-stack-sm bg-surface-container-low px-stack-md py-16 text-center">
+            <h2 className="font-headline text-headline-sm text-deep-gold">
+              Our Mission
+            </h2>
+            <p className="max-w-2xl font-body text-body-lg italic text-on-surface-variant">
+              Our mission is to create beautiful handcrafted wigs while
+              providing meaningful employment opportunities for skilled artisans
+              and delivering exceptional quality to customers around the world.
+            </p>
+          </div>
+
+          {/*
+            OPTIONAL — Production flexibility statement (client to confirm before enabling):
+            "Production may take place in different locations depending on artisan availability,
+            quality standards, and operational needs. Regardless of location, every Nykia B wig
+            is handcrafted and inspected to meet our quality requirements."
+          */}
 
           <ProseSection title="Our Commitment to Quality">
             <p>
@@ -92,17 +99,10 @@ export default function AboutPage() {
             <p>
               Every Nykia B Luxury Hair wig is handcrafted by skilled artisans
               using premium-quality materials and techniques refined through
-              experience and craftsmanship.
-            </p>
-            <p>
-              Rather than focusing on mass production, we focus on attention to
-              detail, consistency, and workmanship. Every handcrafted piece
-              reflects the care, pride, and expertise of the artisan who created
-              it.
-            </p>
-            <p>
-              Our commitment is simple: create products that customers can wear
-              with confidence and enjoy for years with proper care.
+              experience and craftsmanship. Rather than focusing on mass
+              production, we focus on attention to detail, consistency, and
+              workmanship. Every handcrafted piece reflects the care, pride,
+              and expertise of the artisan who created it.
             </p>
           </ProseSection>
 
@@ -111,14 +111,11 @@ export default function AboutPage() {
             <p>
               We are committed to creating meaningful economic opportunities by
               partnering with skilled craftspeople and supporting talented
-              individuals and their families through meaningful work.
-            </p>
-            <p>
-              We believe successful businesses should create value not only for
-              customers, but also for the communities in which they operate.
-              Every handcrafted wig represents both exceptional craftsmanship
-              and the opportunity to support artisans who take pride in their
-              work.
+              artisans through meaningful work. We are committed to creating
+              opportunities for African artisans and supporting craftsmanship
+              through ethical partnerships and professional training. We believe
+              successful businesses should create value not only for customers,
+              but also for the communities they support.
             </p>
           </ProseSection>
 
